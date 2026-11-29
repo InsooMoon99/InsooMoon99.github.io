@@ -3,16 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#060a08">
 <title>Unreal RPG · 문인수</title>
 <meta name="description" content="게임 프로그래머 문인수의 포트폴리오 · C++ · Unreal Engine · DirectX 11">
 <meta property="og:image" content="../../assets/img/rpg/main.webp">
 <link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/site.js" defer></script>
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 <nav class="nav"><div class="w"><a class="me" href="../../">문인수</a><a href="../../projects/expedition/">Expedition_158</a><a href="../../projects/felixparty/">Felix Party</a><a href="../../projects/push/">PUSH!!</a><a href="../../projects/rpg/" class="on">Unreal RPG</a></div></nav>
 
 <header class="phero">
   <div class="shot" style="background-image:url('../../assets/img/rpg/main.webp'); background-position:50% 50%"></div>
+  <div class="floor" aria-hidden="true"></div>
   <div class="w">
     <div class="meta-line">싱글 액션 RPG · 2023.07 – 2023.09 · 1인 · Unreal Engine 4 · C++ · Behavior Tree</div>
     <h1>Unreal RPG</h1>
@@ -28,35 +32,35 @@
 <main class="w">
   <section class="block">
     <div class="kicker"><span class="bar"></span><b>플레이 장면</b></div>
-    <div class="shots"><figure><img src="../../assets/img/rpg/main.webp" alt="보스전" loading="lazy"><figcaption><span>게임 화면</span>보스전</figcaption></figure><figure><img src="../../assets/img/rpg/parry.webp" alt="반격" loading="lazy"><figcaption><span>게임 화면</span>반격</figcaption></figure><figure><img src="../../assets/img/rpg/bow.webp" alt="활 조준" loading="lazy"><figcaption><span>게임 화면</span>활 조준</figcaption></figure></div>
-    <div class="shots more-row"><figure><img src="../../assets/img/rpg/target.webp" alt="타겟팅" loading="lazy"><figcaption><span>게임 화면</span>타겟팅</figcaption></figure><figure><img src="../../assets/img/rpg/ik.webp" alt="발 IK 전/후" loading="lazy"><figcaption><span>게임 화면</span>발 IK 전/후</figcaption></figure><figure><img src="../../assets/img/rpg/parkour.webp" alt="파쿠르" loading="lazy"><figcaption><span>게임 화면</span>파쿠르</figcaption></figure></div>
+    <div class="shots reveal"><figure><img src="../../assets/img/rpg/main.webp" alt="보스전" loading="lazy"><figcaption><span>게임 화면</span>보스전</figcaption></figure><figure><img src="../../assets/img/rpg/parry.webp" alt="반격" loading="lazy"><figcaption><span>게임 화면</span>반격</figcaption></figure><figure><img src="../../assets/img/rpg/bow.webp" alt="활 조준" loading="lazy"><figcaption><span>게임 화면</span>활 조준</figcaption></figure></div>
+    <div class="shots more-row reveal"><figure><img src="../../assets/img/rpg/target.webp" alt="타겟팅" loading="lazy"><figcaption><span>게임 화면</span>타겟팅</figcaption></figure><figure><img src="../../assets/img/rpg/ik.webp" alt="발 IK 전/후" loading="lazy"><figcaption><span>게임 화면</span>발 IK 전/후</figcaption></figure><figure><img src="../../assets/img/rpg/parkour.webp" alt="파쿠르" loading="lazy"><figcaption><span>게임 화면</span>파쿠르</figcaption></figure></div>
   </section>
 <section class="case" id="case1">
   <div class="kicker"><span class="bar"></span><b>사례 01</b><span class="chip">구조</span></div>
   <h2 class="big">캐릭터와 동작을 <em>컴포넌트로 분리</em></h2>
   <p class="lead">동작을 바꿀 때 캐릭터 클래스를 건드리지 않고, 같은 동작을 여러 캐릭터가 쓰게 하려고 나눴습니다.</p>
-  <div class="case-body"><ol class="steps"><li><span>Weapon · State · Movement · Behavior 컴포넌트로 역할을 나눴습니다.</span></li><li><span>무기 관련 명령은 Weapon Component로만 들어가고, 무기별 몽타주·클래스는 Data Asset(<code>DA_Sword</code>, <code>DA_Bow</code>…)으로 관리합니다.</span></li><li><span>무기 종류가 바뀌면 델리게이트로 Blend Space를 바꾼 뒤 장착합니다.</span></li><li><span>콤보는 몽타주의 Notify State 구간에서 다음 입력이 들어왔는지(<code>bExist</code>)로 이어 갑니다.</span></li></ol><div class="stack"><figure class="fig"><img src="../../assets/img/rpg/combo.webp" alt="몽타주 노티파이로 만든 콤보 구간" loading="lazy"><figcaption><b>화면</b>몽타주 노티파이로 만든 콤보 구간</figcaption></figure></div></div>
+  <div class="case-body reveal"><ol class="steps"><li><span>Weapon · State · Movement · Behavior 컴포넌트로 역할을 나눴습니다.</span></li><li><span>무기 관련 명령은 Weapon Component로만 들어가고, 무기별 몽타주·클래스는 Data Asset(<code>DA_Sword</code>, <code>DA_Bow</code>…)으로 관리합니다.</span></li><li><span>무기 종류가 바뀌면 델리게이트로 Blend Space를 바꾼 뒤 장착합니다.</span></li><li><span>콤보는 몽타주의 Notify State 구간에서 다음 입력이 들어왔는지(<code>bExist</code>)로 이어 갑니다.</span></li></ol><div class="stack"><figure class="fig"><img src="../../assets/img/rpg/combo.webp" alt="몽타주 노티파이로 만든 콤보 구간" loading="lazy"><figcaption><b>화면</b>몽타주 노티파이로 만든 콤보 구간</figcaption></figure></div></div>
 </section>
 <section class="case" id="case2">
   <div class="kicker"><span class="bar"></span><b>사례 02</b><span class="chip">벡터 수학</span></div>
   <h2 class="big">가드는 <em>내적</em>, 타겟 좌우 전환은 외적</h2>
   
-  <div class="case-body"><ol class="steps"><li><span>가드: 공격자와 피격자의 방향 벡터를 내적해 양수면 막습니다.</span></li><li><span>반격 구간(Notify State) 안에서 맞으면 반격하고, 기절한 적에게 처형 스킬을 쓸 수 있습니다.</span></li><li><span>타겟팅: Sphere Trace로 후보를 모으고, 전방 벡터와 대상 방향의 외적을 Up 벡터와 내적해 왼쪽·오른쪽을 가립니다.</span></li></ol><div class="stack"><figure class="fig"><pre><code>FVector normal = (Target - Player.Location).GetSafeNormal();
-FVector cross  = FVector::CrossProduct(Player.Forward, normal);
-float   dot    = FVector::DotProduct(cross, Player.Up);
-// dot &lt; 0 : 왼쪽,  dot &gt; 0 : 오른쪽</code></pre><figcaption><b>코드</b>핵심 부분만 옮겼습니다</figcaption></figure><figure class="fig"><img src="../../assets/img/rpg/target.webp" alt="Sphere Trace 타겟팅" loading="lazy"><figcaption><b>화면</b>Sphere Trace 타겟팅</figcaption></figure></div></div>
+  <div class="case-body reveal"><ol class="steps"><li><span>가드: 공격자와 피격자의 방향 벡터를 내적해 양수면 막습니다.</span></li><li><span>반격 구간(Notify State) 안에서 맞으면 반격하고, 기절한 적에게 처형 스킬을 쓸 수 있습니다.</span></li><li><span>타겟팅: Sphere Trace로 후보를 모으고, 전방 벡터와 대상 방향의 외적을 Up 벡터와 내적해 왼쪽·오른쪽을 가립니다.</span></li></ol><div class="stack"><figure class="fig"><pre><code>FVector normal = (Target - Player.Location).<i class="t-f">GetSafeNormal</i>();
+FVector cross  = FVector::<i class="t-f">CrossProduct</i>(Player.Forward, normal);
+<i class="t-k">float</i>   dot    = FVector::<i class="t-f">DotProduct</i>(cross, Player.Up);
+<i class="t-c">// dot &lt; 0 : 왼쪽,  dot &gt; 0 : 오른쪽</i></code></pre><figcaption><b>코드</b>핵심 부분만 옮겼습니다</figcaption></figure><figure class="fig"><img src="../../assets/img/rpg/target.webp" alt="Sphere Trace 타겟팅" loading="lazy"><figcaption><b>화면</b>Sphere Trace 타겟팅</figcaption></figure></div></div>
 </section>
 <section class="case" id="case3">
   <div class="kicker"><span class="bar"></span><b>사례 03</b><span class="chip">애니메이션</span></div>
   <h2 class="big">경사면 <em>Foot IK</em>와 Arrow 트레이스 파쿠르</h2>
   
-  <div class="case-body"><ol class="steps"><li><span>발 소켓에서 Line Trace로 바닥까지 거리를 재고, Two Bone IK로 다리를 맞춥니다.</span></li><li><span>발과 무릎에 가상 본을 두고 골반(Pelvis)도 함께 내려 자연스럽게 만듭니다.</span></li><li><span>파쿠르는 캐릭터 주변 Arrow Component들에서 Line Trace를 쏴, 결과에 따라 오르기·뛰어넘기·벽 점프·슬라이딩을 고릅니다.</span></li><li><span>몽타주와 거리 조건은 CSV 데이터 테이블로 관리합니다.</span></li></ol><div class="stack"><figure class="fig"><img src="../../assets/img/rpg/ik.webp" alt="IK 적용 전 / 후" loading="lazy"><figcaption><b>화면</b>IK 적용 전 / 후</figcaption></figure></div></div>
+  <div class="case-body reveal"><ol class="steps"><li><span>발 소켓에서 Line Trace로 바닥까지 거리를 재고, Two Bone IK로 다리를 맞춥니다.</span></li><li><span>발과 무릎에 가상 본을 두고 골반(Pelvis)도 함께 내려 자연스럽게 만듭니다.</span></li><li><span>파쿠르는 캐릭터 주변 Arrow Component들에서 Line Trace를 쏴, 결과에 따라 오르기·뛰어넘기·벽 점프·슬라이딩을 고릅니다.</span></li><li><span>몽타주와 거리 조건은 CSV 데이터 테이블로 관리합니다.</span></li></ol><div class="stack"><figure class="fig"><img src="../../assets/img/rpg/ik.webp" alt="IK 적용 전 / 후" loading="lazy"><figcaption><b>화면</b>IK 적용 전 / 후</figcaption></figure></div></div>
 </section>
 
   <section class="block">
     <div class="kicker"><span class="bar"></span><b>문제 해결</b></div>
     <h2 class="big">막혔던 지점과 <em>푼 방법</em></h2>
-    <article class="trouble"><div><h3>플레이어가 무기를 들면 적도 같이 들던 문제</h3><dl class="psr"><dt class="p">증상</dt><dd>플레이어가 무기를 장착하면 같은 무기를 쓰는 적 AI도 함께 장착 동작을 했습니다.</dd><dt class="c">원인</dt><dd>Data Asset 안에서 만든 공격·스킬·장착 객체를 모든 캐릭터가 공유하고 있었습니다. 캐릭터마다 객체 주소가 같은 것을 확인했습니다.</dd><dt class="s">해결</dt><dd>Weapon Data 클래스를 따로 두고 팩토리처럼 캐릭터마다 객체를 새로 만들게 했습니다. Data Asset은 설정값만 들고, 실행 객체는 Weapon Data가 소유합니다.</dd><dt class="r">결과</dt><dd>같은 Data Asset을 써도 캐릭터별로 상태가 분리됩니다.</dd></dl></div><figure class="fig"><img src="../../assets/img/rpg/share.webp" alt="문제 상황: 플레이어와 적이 동시에 장착" loading="lazy"><figcaption><b>화면</b>문제 상황: 플레이어와 적이 동시에 장착</figcaption></figure></article>
+    <article class="trouble reveal"><div><h3>플레이어가 무기를 들면 적도 같이 들던 문제</h3><dl class="psr"><dt class="p">증상</dt><dd>플레이어가 무기를 장착하면 같은 무기를 쓰는 적 AI도 함께 장착 동작을 했습니다.</dd><dt class="c">원인</dt><dd>Data Asset 안에서 만든 공격·스킬·장착 객체를 모든 캐릭터가 공유하고 있었습니다. 캐릭터마다 객체 주소가 같은 것을 확인했습니다.</dd><dt class="s">해결</dt><dd>Weapon Data 클래스를 따로 두고 팩토리처럼 캐릭터마다 객체를 새로 만들게 했습니다. Data Asset은 설정값만 들고, 실행 객체는 Weapon Data가 소유합니다.</dd><dt class="r">결과</dt><dd>같은 Data Asset을 써도 캐릭터별로 상태가 분리됩니다.</dd></dl></div><figure class="fig"><img src="../../assets/img/rpg/share.webp" alt="문제 상황: 플레이어와 적이 동시에 장착" loading="lazy"><figcaption><b>화면</b>문제 상황: 플레이어와 적이 동시에 장착</figcaption></figure></article>
   </section>
 
   <a class="next" href="../../"><span class="label">처음으로 →</span><b>문인수</b></a>

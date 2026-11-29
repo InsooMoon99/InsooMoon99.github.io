@@ -3,16 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#060a08">
 <title>Felix Party · 문인수</title>
 <meta name="description" content="게임 프로그래머 문인수의 포트폴리오 · C++ · Unreal Engine · DirectX 11">
 <meta property="og:image" content="../../assets/img/fp/main.webp">
 <link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/site.js" defer></script>
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 <nav class="nav"><div class="w"><a class="me" href="../../">문인수</a><a href="../../projects/expedition/">Expedition_158</a><a href="../../projects/felixparty/" class="on">Felix Party</a><a href="../../projects/push/">PUSH!!</a><a href="../../projects/rpg/">Unreal RPG</a></div></nav>
 
 <header class="phero">
   <div class="shot" style="background-image:url('../../assets/img/fp/main.webp'); background-position:50% 50%"></div>
+  <div class="floor" aria-hidden="true"></div>
   <div class="w">
     <div class="meta-line">멀티 파티 게임 · 2024.07 – 2024.09 · 3인 · Unreal Engine 5 · C++ · Listen Server · Steam</div>
     <h1>Felix Party</h1>
@@ -28,39 +32,39 @@
 <main class="w">
   <section class="block">
     <div class="kicker"><span class="bar"></span><b>플레이 장면</b></div>
-    <div class="shots"><figure><img src="../../assets/img/fp/main.webp" alt="미니게임들" loading="lazy"><figcaption><span>게임 화면</span>미니게임들</figcaption></figure><figure><img src="../../assets/img/fp/lobby.webp" alt="로비" loading="lazy"><figcaption><span>게임 화면</span>로비</figcaption></figure><figure><img src="../../assets/img/fp/parkour.webp" alt="Only Run" loading="lazy"><figcaption><span>게임 화면</span>Only Run</figcaption></figure></div>
-    <div class="shots more-row"><figure><img src="../../assets/img/fp/run.webp" alt="PUSH 미니게임" loading="lazy"><figcaption><span>게임 화면</span>PUSH 미니게임</figcaption></figure><figure><img src="../../assets/img/fp/ready.webp" alt="준비 확인" loading="lazy"><figcaption><span>게임 화면</span>준비 확인</figcaption></figure><figure><img src="../../assets/img/fp/rank.webp" alt="토탈 랭크" loading="lazy"><figcaption><span>게임 화면</span>토탈 랭크</figcaption></figure></div>
+    <div class="shots reveal"><figure><img src="../../assets/img/fp/main.webp" alt="미니게임들" loading="lazy"><figcaption><span>게임 화면</span>미니게임들</figcaption></figure><figure><img src="../../assets/img/fp/lobby.webp" alt="로비" loading="lazy"><figcaption><span>게임 화면</span>로비</figcaption></figure><figure><img src="../../assets/img/fp/parkour.webp" alt="Only Run" loading="lazy"><figcaption><span>게임 화면</span>Only Run</figcaption></figure></div>
+    <div class="shots more-row reveal"><figure><img src="../../assets/img/fp/run.webp" alt="PUSH 미니게임" loading="lazy"><figcaption><span>게임 화면</span>PUSH 미니게임</figcaption></figure><figure><img src="../../assets/img/fp/ready.webp" alt="준비 확인" loading="lazy"><figcaption><span>게임 화면</span>준비 확인</figcaption></figure><figure><img src="../../assets/img/fp/rank.webp" alt="토탈 랭크" loading="lazy"><figcaption><span>게임 화면</span>토탈 랭크</figcaption></figure></div>
   </section>
 <section class="case" id="case1">
   <div class="kicker"><span class="bar"></span><b>사례 01</b><span class="chip">네트워크</span></div>
   <h2 class="big">세션 → 로비 → 미니게임 → 토탈 랭크로 <em>이어지는 흐름</em></h2>
   
-  <div class="case-body"><ol class="steps"><li><span>호스트가 정한 맵·라운드 수는 Lobby GameState에 저장하고 리플리케이션으로 모든 클라이언트에 동기화합니다.</span></li><li><span>전원이 준비 완료일 때만 호스트의 [게임 시작] 버튼이 켜집니다.</span></li><li><span>플레이어 이름 · 색 · 점수는 GameInstance로 다음 레벨의 GameState에 넘기고, 라운드가 끝날 때마다 토탈 점수를 갱신합니다.</span></li></ol><div class="stack"><figure class="fig"><img src="../../assets/img/fp/ready.webp" alt="모든 플레이어가 READY여야 시작" loading="lazy"><figcaption><b>화면</b>모든 플레이어가 READY여야 시작</figcaption></figure></div></div>
+  <div class="case-body reveal"><ol class="steps"><li><span>호스트가 정한 맵·라운드 수는 Lobby GameState에 저장하고 리플리케이션으로 모든 클라이언트에 동기화합니다.</span></li><li><span>전원이 준비 완료일 때만 호스트의 [게임 시작] 버튼이 켜집니다.</span></li><li><span>플레이어 이름 · 색 · 점수는 GameInstance로 다음 레벨의 GameState에 넘기고, 라운드가 끝날 때마다 토탈 점수를 갱신합니다.</span></li></ol><div class="stack"><figure class="fig"><img src="../../assets/img/fp/ready.webp" alt="모든 플레이어가 READY여야 시작" loading="lazy"><figcaption><b>화면</b>모든 플레이어가 READY여야 시작</figcaption></figure></div></div>
 </section>
 <section class="case" id="case2">
   <div class="kicker"><span class="bar"></span><b>사례 02</b><span class="chip">게임 상태</span></div>
   <h2 class="big">상태 변경은 <em>델리게이트 Broadcast</em>로</h2>
   <p class="lead">게임 상태를 보는 쪽(HUD, 캐릭터 등)이 서로를 몰라도 되게, 상태가 바뀔 때 델리게이트로 알리게 했습니다.</p>
-  <div class="case-body"><ol class="steps"><li><span><code>OnGameStateTypeChanged</code> 델리게이트를 정의합니다.</span></li><li><span>상태가 바뀔 때마다 이전 상태와 새 상태를 함께 Broadcast합니다.</span></li><li><span>플레이어 상태(StateType)도 같은 방식으로 처리합니다.</span></li></ol><div class="stack"><figure class="fig"><pre><code>void ADefaultGameState::ChangeGameType(EGameStateType InGameType)
+  <div class="case-body reveal"><ol class="steps"><li><span><code>OnGameStateTypeChanged</code> 델리게이트를 정의합니다.</span></li><li><span>상태가 바뀔 때마다 이전 상태와 새 상태를 함께 Broadcast합니다.</span></li><li><span>플레이어 상태(StateType)도 같은 방식으로 처리합니다.</span></li></ol><div class="stack"><figure class="fig"><pre><code><i class="t-k">void</i> ADefaultGameState::<i class="t-f">ChangeGameType</i>(EGameStateType InGameType)
 {
     EGameStateType prevGameType = GameStateType;
     GameStateType = InGameType;
 
-    if (OnGameStateTypeChanged.IsBound())
-        OnGameStateTypeChanged.Broadcast(prevGameType, GameStateType);
+    <i class="t-k">if</i> (OnGameStateTypeChanged.<i class="t-f">IsBound</i>())
+        OnGameStateTypeChanged.<i class="t-f">Broadcast</i>(prevGameType, GameStateType);
 }</code></pre><figcaption><b>코드</b>핵심 부분만 옮겼습니다</figcaption></figure></div></div>
 </section>
 <section class="case" id="case3">
   <div class="kicker"><span class="bar"></span><b>사례 03</b><span class="chip">애니메이션</span></div>
   <h2 class="big">Only Run: 장애물 높이에 맞춰 <em>달라지는 파쿠르</em></h2>
   
-  <div class="case-body"><ol class="steps"><li><span>캐릭터 앞쪽으로 Line Trace를 쏴서 넘을 수 있는 오브젝트인지 확인합니다.</span></li><li><span>오브젝트 높이에 따라 Low · Jump · High 중 다른 파쿠르 데이터를 고릅니다.</span></li><li><span>몽타주의 Notify State 구간에서 <code>Add or Update Warp Target</code>으로 Parkour Pos를 지정해 캐릭터를 움직입니다.</span></li></ol><div class="stack"><figure class="fig"><img src="../../assets/img/fp/parkour.webp" alt="모션 워핑으로 넘는 장애물" loading="lazy"><figcaption><b>화면</b>모션 워핑으로 넘는 장애물</figcaption></figure></div></div>
+  <div class="case-body reveal"><ol class="steps"><li><span>캐릭터 앞쪽으로 Line Trace를 쏴서 넘을 수 있는 오브젝트인지 확인합니다.</span></li><li><span>오브젝트 높이에 따라 Low · Jump · High 중 다른 파쿠르 데이터를 고릅니다.</span></li><li><span>몽타주의 Notify State 구간에서 <code>Add or Update Warp Target</code>으로 Parkour Pos를 지정해 캐릭터를 움직입니다.</span></li></ol><div class="stack"><figure class="fig"><img src="../../assets/img/fp/parkour.webp" alt="모션 워핑으로 넘는 장애물" loading="lazy"><figcaption><b>화면</b>모션 워핑으로 넘는 장애물</figcaption></figure></div></div>
 </section>
 
   <section class="block">
     <div class="kicker"><span class="bar"></span><b>문제 해결</b></div>
     <h2 class="big">막혔던 지점과 <em>푼 방법</em></h2>
-    <article class="trouble solo"><div><h3>클라이언트만 늦게 넘어오던 레벨 이동</h3><dl class="psr"><dt class="p">증상</dt><dd>로비에서 게임 맵으로 넘어갈 때 클라이언트들의 이동이 지연되었습니다.</dd><dt class="s">해결</dt><dd>Transition Map을 두고 Seamless Travel로 바꿔, 연결을 끊지 않고 레벨을 옮기게 했습니다.</dd><dt class="r">결과</dt><dd>호스트와 클라이언트가 함께 다음 맵으로 넘어갑니다.</dd></dl></div></article><article class="trouble"><div><h3>위젯 하나 추가할 때마다 늘어나던 반복 코드</h3><dl class="psr"><dt class="p">증상</dt><dd>위젯을 배열로 들고 있어 무엇이 몇 번인지 알아보기 어렵고, 추가할 때마다 비슷한 함수가 늘었습니다.</dd><dt class="s">해결</dt><dd>Default HUD 클래스를 만들고 Enum 키의 Map으로 위젯을 분류, 생성은 템플릿 함수 하나로 합쳤습니다.</dd><dt class="r">결과</dt><dd>중복 함수가 사라졌고, 새 위젯은 Enum과 클래스만 등록하면 됩니다.</dd></dl></div><figure class="fig"><img src="../../assets/img/fp/hud_code.webp" alt="Enum → 위젯 Map을 템플릿 함수로 생성" loading="lazy"><figcaption><b>화면</b>Enum → 위젯 Map을 템플릿 함수로 생성</figcaption></figure></article>
+    <article class="trouble reveal solo"><div><h3>클라이언트만 늦게 넘어오던 레벨 이동</h3><dl class="psr"><dt class="p">증상</dt><dd>로비에서 게임 맵으로 넘어갈 때 클라이언트들의 이동이 지연되었습니다.</dd><dt class="s">해결</dt><dd>Transition Map을 두고 Seamless Travel로 바꿔, 연결을 끊지 않고 레벨을 옮기게 했습니다.</dd><dt class="r">결과</dt><dd>호스트와 클라이언트가 함께 다음 맵으로 넘어갑니다.</dd></dl></div></article><article class="trouble reveal"><div><h3>위젯 하나 추가할 때마다 늘어나던 반복 코드</h3><dl class="psr"><dt class="p">증상</dt><dd>위젯을 배열로 들고 있어 무엇이 몇 번인지 알아보기 어렵고, 추가할 때마다 비슷한 함수가 늘었습니다.</dd><dt class="s">해결</dt><dd>Default HUD 클래스를 만들고 Enum 키의 Map으로 위젯을 분류, 생성은 템플릿 함수 하나로 합쳤습니다.</dd><dt class="r">결과</dt><dd>중복 함수가 사라졌고, 새 위젯은 Enum과 클래스만 등록하면 됩니다.</dd></dl></div><figure class="fig"><img src="../../assets/img/fp/hud_code.webp" alt="Enum → 위젯 Map을 템플릿 함수로 생성" loading="lazy"><figcaption><b>화면</b>Enum → 위젯 Map을 템플릿 함수로 생성</figcaption></figure></article>
   </section>
 
   <a class="next" href="../push/"><span class="label">다음 프로젝트 →</span><b>PUSH!!</b></a>
