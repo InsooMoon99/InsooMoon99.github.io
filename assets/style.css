@@ -320,3 +320,47 @@ footer { background: var(--bg); }
 .phones figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 36px 14px 12px; background: linear-gradient(transparent, rgba(0,0,0,.88)); font-weight: 700; font-size: 14px; }
 .phones figcaption span { display: block; color: var(--acc); font-size: 12px; }
 @media (max-width: 960px) { .phones { grid-template-columns: repeat(2, minmax(0, 1fr)); } .index { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ===== AI 활용 ===== */
+.ai { padding: 130px 0 40px; border-bottom: 1px solid var(--acc-line); }
+.ai-top { padding-top: 118px; padding-bottom: 90px; background: radial-gradient(900px 520px at 85% 0, rgba(52,229,139,.17), transparent 70%); }
+.ai-who { font-family: var(--mono); font-size: 14px; color: var(--sub); margin-bottom: 34px; }
+.ai-title { font-size: clamp(54px, 9.4vw, 150px); line-height: 1.04; font-weight: 900; letter-spacing: -.05em; margin: 0 0 28px; }
+.ai-title em, .ai-shot h3 em { font-style: normal; color: var(--acc); }
+.ai-lead { font-size: clamp(19px, 1.8vw, 25px); font-weight: 600; color: var(--sub); margin: 0 0 54px; max-width: 900px; }
+.ai-lead b { color: var(--ink); font-weight: 800; }
+.ai-flow { list-style: none; padding: 0; margin: 0 0 40px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--line); }
+.ai-flow li { padding: 24px 26px 28px 0; }
+.ai-flow li + li { padding-left: 26px; border-left: 1px solid var(--line); }
+.ai-flow .who { font-size: 13px; font-weight: 800; color: var(--acc); }
+.ai-flow .who.me { background: var(--acc); color: #04140b; padding: 2px 10px; }
+.ai-flow h4 { font-size: 27px; font-weight: 900; letter-spacing: -.02em; margin: 10px 0 6px; }
+.ai-flow p { margin: 0; font-size: 15px; color: var(--sub); }
+.ai-shot { padding: 56px 0 30px; }
+.ai-cap { display: grid; grid-template-columns: 1.1fr 1fr; column-gap: 48px; align-items: end; margin-bottom: 26px; }
+.ai-cap .label { grid-column: 1 / -1; }
+.ai-cap h3 { font-size: clamp(30px, 3.5vw, 52px); line-height: 1.22; font-weight: 900; letter-spacing: -.035em; margin: 4px 0 0; }
+.ai-cap p { margin: 0 0 6px; color: var(--sub); }
+.ai-shot img { width: 100%; border: 1px solid var(--acc-line); box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 60px rgba(52,229,139,.12); }
+.ai .more { margin-top: 16px; }
+@media (max-width: 960px) {
+  .ai-flow { grid-template-columns: 1fr; }
+  .ai-flow li, .ai-flow li + li { padding: 18px 0; border-left: 0; }
+  .ai-flow li + li { border-top: 1px solid var(--line); }
+  .ai-cap { grid-template-columns: 1fr; row-gap: 12px; }
+}
+
+/* AI 활용: 첫 화면에서 스튜디오 화면이 바로 보이도록 촘촘하게 */
+.ai { padding-top: 84px; }
+.ai-top { padding-top: 92px; }
+.ai .kicker { margin-bottom: 6px; }
+.ai-who { margin-bottom: 14px; }
+.ai-title { font-size: clamp(44px, 6.4vw, 100px); margin-bottom: 10px; }
+.ai-lead { font-size: clamp(17px, 1.4vw, 21px); margin-bottom: 22px; max-width: none; }
+.ai-flow { margin-bottom: 0; }
+.ai-flow li, .ai-flow li + li { padding-top: 14px; padding-bottom: 16px; }
+.ai-flow h4 { font-size: 22px; margin: 4px 0 2px; }
+.ai-flow p { font-size: 14px; line-height: 1.55; }
+.ai-shot { padding: 30px 0 22px; }
+.ai-cap { margin-bottom: 18px; }
+.ai-cap h3 { font-size: clamp(28px, 2.8vw, 42px); }
