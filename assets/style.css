@@ -364,3 +364,7 @@ footer { background: var(--bg); }
 .ai-shot { padding: 30px 0 22px; }
 .ai-cap { margin-bottom: 18px; }
 .ai-cap h3 { font-size: clamp(28px, 2.8vw, 42px); }
+
+/* 좁은 화면: 긴 코드 블록이 페이지를 넓히지 않게 */
+.case-body > *, .stack > * { min-width: 0; }
+@media (max-width: 960px) { .case-body { grid-template-columns: minmax(0, 1fr); } .stack { grid-template-columns: minmax(0, 1fr); } }
