@@ -7,25 +7,22 @@
 <title>Unreal RPG · 문인수</title>
 <meta name="description" content="게임 프로그래머 문인수의 포트폴리오 · C++ · Unreal Engine · DirectX 11">
 <meta property="og:image" content="../../assets/img/rpg/main.webp">
-<link rel="stylesheet" href="../../assets/style.css">
-<script src="../../assets/site.js" defer></script>
+<link rel="stylesheet" href="../../assets/style.css?v=20261201b">
+<script src="../../assets/site.js?v=20261201b" defer></script>
 </head>
 <body>
 <div class="progress" aria-hidden="true"></div>
-<nav class="nav"><div class="w"><a class="me" href="../../">문인수</a><a href="../../projects/expedition/">Expedition_158</a><a href="../../projects/felixparty/">Felix Party</a><a href="../../projects/push/">PUSH!!</a><a href="../../projects/rpg/" class="on">Unreal RPG</a></div></nav>
+<nav class="nav"><div class="w"><a class="me" href="../../">문인수</a><a href="../../projects/expedition/">Expedition_158</a><a href="../../projects/felixparty/">Felix Party</a><a href="../../projects/push/">PUSH!!</a><a href="../../projects/rpg/" class="on">Unreal RPG</a><a href="../../projects/unity-ai/">Unity × AI</a></div></nav>
 
 <header class="phero">
-  <div class="shot" style="background-image:url('../../assets/img/rpg/main.webp'); background-position:50% 50%"></div>
+  <div class="shot"><i class="bg" style="background-image:url(../../assets/img/rpg/main.webp)"></i><img class="fg" src="../../assets/img/rpg/main.webp" alt="" style="--w:700px; --h:490px; object-position:50% 50%"></div>
   <div class="floor" aria-hidden="true"></div>
   <div class="w">
     <div class="meta-line">싱글 액션 RPG · 2023.07 – 2023.09 · 1인 · Unreal Engine 4 · C++ · Behavior Tree</div>
     <h1>Unreal RPG</h1>
     <p class="say">무기 4종의 전투와 적 AI, 파쿠르를 갖춘 오픈월드 싱글 액션 RPG입니다. 혼자 전부 만들었습니다.</p>
     <dl class="facts"><dt>기간</dt><dd>2023.07 – 2023.09 (약 2개월)</dd><dt>인원</dt><dd>1인</dd><dt>담당</dt><dd>전체</dd></dl>
-    <div class="cta">
-      <a class="more" href="https://youtu.be/hWazQvsdSos">▶ YouTube에서 영상 보기</a>
-      <a class="ghost" href="https://github.com/InsooMoon99/Unreal_C-_Portfolio">GitHub 코드 ↗</a>
-    </div>
+    <div class="cta"><a class="more" href="https://youtu.be/hWazQvsdSos">▶ YouTube에서 영상 보기</a><a class="ghost" href="https://github.com/InsooMoon99/Unreal_C-_Portfolio">GitHub 코드 ↗</a></div>
   </div>
 </header>
 
@@ -63,7 +60,7 @@ FVector cross  = FVector::<i class="t-f">CrossProduct</i>(Player.Forward, normal
     <article class="trouble reveal"><div><h3>플레이어가 무기를 들면 적도 같이 들던 문제</h3><dl class="psr"><dt class="p">증상</dt><dd>플레이어가 무기를 장착하면 같은 무기를 쓰는 적 AI도 함께 장착 동작을 했습니다.</dd><dt class="c">원인</dt><dd>Data Asset 안에서 만든 공격·스킬·장착 객체를 모든 캐릭터가 공유하고 있었습니다. 캐릭터마다 객체 주소가 같은 것을 확인했습니다.</dd><dt class="s">해결</dt><dd>Weapon Data 클래스를 따로 두고 팩토리처럼 캐릭터마다 객체를 새로 만들게 했습니다. Data Asset은 설정값만 들고, 실행 객체는 Weapon Data가 소유합니다.</dd><dt class="r">결과</dt><dd>같은 Data Asset을 써도 캐릭터별로 상태가 분리됩니다.</dd></dl></div><figure class="fig"><img src="../../assets/img/rpg/share.webp" alt="문제 상황: 플레이어와 적이 동시에 장착" loading="lazy"><figcaption><b>화면</b>문제 상황: 플레이어와 적이 동시에 장착</figcaption></figure></article>
   </section>
 
-  <a class="next" href="../../"><span class="label">처음으로 →</span><b>문인수</b></a>
+  <a class="next" href="../unity-ai/"><span class="label">다음 프로젝트 →</span><b>Unity × AI</b></a>
 </main>
 <footer><div class="w">
   <span>문인수 · 게임 프로그래머</span>
