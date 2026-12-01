@@ -7,8 +7,8 @@
 <title>AI 활용 게임 개발 · 문인수</title>
 <meta name="description" content="게임 프로그래머 문인수의 포트폴리오 · C++ · Unreal Engine · DirectX 11">
 <meta property="og:image" content="../../assets/img/ai/cover.webp">
-<link rel="stylesheet" href="../../assets/style.css?v=20261201e">
-<script src="../../assets/site.js?v=20261201e" defer></script>
+<link rel="stylesheet" href="../../assets/style.css?v=20261201h">
+<script src="../../assets/site.js?v=20261201h" defer></script>
 </head>
 <body>
 <div class="progress" aria-hidden="true"></div>
@@ -18,10 +18,10 @@
   <div class="shot"><i class="bg" style="background-image:url(../../assets/img/ai/cover.webp)"></i><img class="fg" src="../../assets/img/ai/cover.webp" alt="" style="--w:1800px; --h:1008px; object-position:100% 50%"></div>
   <div class="floor" aria-hidden="true"></div>
   <div class="w">
-    <div class="meta-line">AI로 만든 Unity 게임 2종 · 2026.11.07 – 2026.12.01 · 3인 · 1인 · Unity 6 · C# · Claude Code · Unity MCP · Codex · Tripo</div>
+    <div class="meta-line">AI로 만든 Unity 게임 2종 · 2026.11.07 – 2026.11.30 · 3인 · 1인 · Unity 6 · C# · Claude Code · Unity MCP · Codex · Tripo</div>
     <h1>AI 활용 게임 개발</h1>
-    <p class="say">AI와 함께 만든 Unity 게임 두 편입니다. 1주짜리 게임잼에서 3명이 만든 잠입 액션과, 혼자 5일 동안 만든 방치형 RPG입니다. 무엇을 만들지 정하고 완료를 판정하는 일은 직접, 시안 · 구현 · 반복 확인은 AI와 나눠 했습니다.</p>
-    <dl class="facts"><dt>기간</dt><dd>2026.11.07 – 2026.12.01</dd><dt>인원</dt><dd>3인 · 1인</dd><dt>담당</dt><dd>Destiny Overclock: UI · 이펙트 · 3층 레벨 · 플레이어 모델 / 키우기: 전체</dd></dl>
+    <p class="say">AI와 함께 만든 Unity 게임 두 편입니다. 1주짜리 게임잼에서 3명이 만든 잠입 액션과, 혼자 3일 동안 만든 방치형 RPG입니다. 무엇을 만들지 정하고 완료를 판정하는 일은 직접, 시안 · 구현 · 반복 확인은 AI와 나눠 했습니다.</p>
+    <dl class="facts"><dt>기간</dt><dd>2026.11.07 – 2026.11.30</dd><dt>인원</dt><dd>3인 · 1인</dd><dt>담당</dt><dd>Destiny Overclock: UI · 이펙트 · 3층 레벨 · 플레이어 모델 / 키우기: 전체</dd></dl>
     <div class="cta"><a class="more" href="https://itch.io/jam/official-unity-game-jam-2026/rate/5319852">itch.io 게임잼 페이지 ↗</a></div>
   </div>
 </header>
@@ -29,15 +29,15 @@
   <div class="w">
     
     <div class="kicker"><span class="bar"></span><b>AI 활용</b></div>
-    <h2 class="ai-title">AI로 만들고, <em>판정은 직접.</em></h2>
-    <p class="ai-lead">생성하고 검수하고 확인하는 과정을 한 화면에 모은 <b>작업 도구 STUDIO</b>(C# WPF)를 직접 만들어 쓰고 있습니다.</p>
-    <ol class="ai-flow"><li><span class="who me">직접</span><h4>기준을 정합니다</h4><p>기준 그림, 팔레트, 통과 조건을 먼저 정합니다.</p></li><li><span class="who">AI</span><h4>만듭니다</h4><p>Claude Code로 도구와 코드를 짜고, Codex로 캐릭터와 옷 그림을 뽑습니다.</p></li><li><span class="who">자동</span><h4>검수합니다</h4><p>몸과 옷의 어긋남, 선 굵기 같은 항목을 스크립트가 재서 통과 · 실패를 남깁니다.</p></li><li><span class="who me">직접</span><h4>판정합니다</h4><p>스튜디오 화면에서 재생해 보고, 어긋난 프레임은 손으로 고칩니다.</p></li></ol>
+    <h2 class="ai-title">AI 에셋 생성 파이프라인,<br><em>C# 하네스로 구축.</em></h2>
+    <p class="ai-lead">AI 생성 → 자동 검수 → 재시도 → 확인을 하나로 묶은 <b>하네스 STUDIO</b>(C# WPF)를 직접 만들어 쓰고 있습니다.</p>
+    <ol class="ai-flow"><li><span class="who me">직접</span><h4>기준을 정합니다</h4><p>기준 그림, 팔레트, 통과 조건을 먼저 정합니다.</p></li><li><span class="who">AI</span><h4>생성합니다</h4><p>하네스가 기준 그림과 지시문을 Codex에 넘겨 캐릭터와 옷 그림을 뽑습니다.</p></li><li><span class="who">자동</span><h4>검수합니다</h4><p>몸과 옷의 어긋남, 비율, 선 굵기를 스크립트가 재서 통과 · 실패를 남깁니다.</p></li><li><span class="who me">직접</span><h4>확인합니다</h4><p>같은 화면에서 재생해 보고, 다시 뽑거나 어긋난 프레임을 손으로 고칩니다.</p></li></ol>
     <article class="ai-shot reveal">
-      <div class="ai-cap"><span class="label">파츠 조합</span><h3>옷은 한 번만 뽑고, <em>조합은 겹치기만</em></h3><p>기본 몸 동작을 한 번 만들고, 옷 조각을 동작마다 따로 생성해 겹칩니다. 조합을 바꿀 때는 새로 생성하지 않아 바로 바뀌고, 프레임별 검사 결과가 화면 아래에 남습니다.</p></div>
-      <a href="../../assets/img/studio/parts.webp"><img src="../../assets/img/studio/parts.webp" alt="직접 만든 스튜디오의 파츠 조합 화면"></a>
+      <div class="ai-cap"><span class="label">파츠 조합</span><h3>생성부터 검수까지, <em>한 흐름으로</em></h3><p>기본 몸 동작과 옷 조각을 AI로 생성하고, 정렬 · 후처리 · 검사를 이어서 돌립니다. 만들어 둔 조각은 겹치기만 하면 되므로 조합을 바꿔도 새로 생성하지 않습니다.</p></div>
+      <a href="../../assets/img/studio/parts-tool.webp"><img src="../../assets/img/studio/parts-tool.webp" alt="직접 만든 스튜디오의 파츠 조합 화면"></a>
     </article><article class="ai-shot reveal">
-      <div class="ai-cap"><span class="label">UI 키트</span><h3>UI 조각 114개를 <em>코드로 한 번에</em></h3><p>창, 버튼, 게이지, 아이콘을 파이썬 코드가 그립니다. 팔레트를 한 곳에서 바꾸고 다시 생성하면 전체가 함께 바뀌고, 9-slice 경계와 설명은 JSON으로 남습니다.</p></div>
-      <a href="../../assets/img/studio/kit.webp"><img src="../../assets/img/studio/kit.webp" alt="직접 만든 스튜디오의 UI 키트 화면"></a>
+      <div class="ai-cap"><span class="label">UI 키트</span><h3>UI 에셋도 <em>같은 하네스에서</em></h3><p>생성 스크립트를 하네스에서 바로 실행하고 결과를 확인합니다. 창, 버튼, 게이지, 아이콘이 한 팔레트를 쓰고, 게임이 읽을 9-slice 정보는 JSON으로 남습니다.</p></div>
+      <a href="../../assets/img/studio/kit-tool.webp"><img src="../../assets/img/studio/kit-tool.webp" alt="직접 만든 스튜디오의 UI 키트 화면"></a>
     </article>
     
   </div>
@@ -55,7 +55,7 @@
     <div class="kicker"><span class="bar"></span><b>게임 02</b><span class="chip">방치형 RPG · Team Sparta Game Changers 1기 과제</span></div>
     <h2 class="big">픽셀 정령검사 키우기</h2>
     <p class="lead">정령검사가 길을 걸으며 몬스터 무리를 자동으로 베고, 곁을 도는 원소 정령을 소환 · 합성해 키우는 세로형 방치 RPG입니다. 보스에 막히면 정령과의 계약을 갱신(환생)해 더 강해진 채로 다시 걷습니다.</p>
-    <dl class="facts"><dt>기간</dt><dd>2026.11.27 – 12.01 (5일)</dd><dt>인원</dt><dd>1인</dd><dt>담당</dt><dd>기획 · 개발 · 리소스 가공 전체</dd><dt>환경</dt><dd>Unity 6000.3 · URP 2D · Android</dd></dl>
+    <dl class="facts"><dt>기간</dt><dd>2026.11.27 – 11.30 (3일)</dd><dt>인원</dt><dd>1인</dd><dt>담당</dt><dd>기획 · 개발 · 리소스 가공 전체</dd><dt>환경</dt><dd>Unity 6000.3 · URP 2D · Android</dd></dl>
     <div class="phones reveal"><figure><img src="../../assets/img/ai/idle_growth_day.webp" alt="성장 탭" loading="lazy"><figcaption><span>게임 화면</span>성장 탭</figcaption></figure><figure><img src="../../assets/img/ai/idle_spirit_tab.webp" alt="정령 장착 · 합성" loading="lazy"><figcaption><span>게임 화면</span>정령 장착 · 합성</figcaption></figure><figure><img src="../../assets/img/ai/idle_summon.webp" alt="연속 소환" loading="lazy"><figcaption><span>게임 화면</span>연속 소환</figcaption></figure><figure><img src="../../assets/img/ai/idle_night_boss.webp" alt="밤 · 보스전" loading="lazy"><figcaption><span>게임 화면</span>밤 · 보스전</figcaption></figure><figure><img src="../../assets/img/ai/idle_rebirth_after.webp" alt="환생 뒤 영구 강화" loading="lazy"><figcaption><span>게임 화면</span>환생 뒤 영구 강화</figcaption></figure></div>
   </section>
 
@@ -92,7 +92,7 @@
 <section class="case" id="case5">
   <div class="kicker"><span class="bar"></span><b>사례 05</b><span class="chip">레퍼런스 분석</span></div>
   <h2 class="big">레퍼런스를 직접 분석해, <em>15분 안에 루프 한 바퀴</em></h2>
-  <p class="lead">키우기 게임은 혼자 5일 동안 만들었습니다. 무엇을 만들지는 레퍼런스(총잡이 고양이)를 직접 플레이하며 정했습니다.</p>
+  <p class="lead">키우기 게임은 혼자 3일 동안 만들었습니다. 무엇을 만들지는 레퍼런스(총잡이 고양이)를 직접 플레이하며 정했습니다.</p>
   <div class="case-body reveal"><ol class="steps"><li><span>약 3시간 40분 동안 환생 4회까지 플레이하며 강화 비용 · 효과 · 환생 보상을 매 단계 기록해 공식으로 정리했습니다.</span></li><li><span>코어 루프(자동 공격 → 강화 → 소환 · 합성 → 보스 → 환생 → 영구 강화)는 유지하고, 기본 공격은 근접 검, 확장 공격은 원거리 정령으로 나눠 한눈에 구분되게 했습니다.</span></li><li><span>평가자가 10~15분 안에 환생까지 보도록 강화 비용 증가율을 1.38에서 1.24로 낮추고, 탭은 스테이지에 맞춰 하나씩 열었습니다.</span></li><li><span>정령 이펙트는 PixelFX로, 바닥은 절차 생성 스크립트로, 효과음은 합성 스크립트로 만들었습니다.</span></li></ol><div class="stack"><figure class="fig"><pre><code><i class="t-c">// Balance.cs: 수치는 이 파일 한 곳에</i>
 public <i class="t-k">static</i> double <i class="t-f">UpgradeCost</i>(<i class="t-k">int</i> lv) =&gt; Math.<i class="t-f">Ceiling</i>(<i class="t-n">10</i> * Math.<i class="t-f">Pow</i>(<i class="t-n">1.24</i>, lv));
 public <i class="t-k">static</i> double <i class="t-f">AtkMult</i>(<i class="t-k">int</i> lv)     =&gt; Math.<i class="t-f">Pow</i>(<i class="t-n">1.085</i>, lv);   <i class="t-c">// 곱</i>

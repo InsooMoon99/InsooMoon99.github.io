@@ -7,8 +7,8 @@
 <title>문인수 · 게임 프로그래머</title>
 <meta name="description" content="게임 프로그래머 문인수의 포트폴리오 · C++ · Unreal Engine · DirectX 11">
 <meta property="og:image" content="assets/img/ex/closing.webp">
-<link rel="stylesheet" href="assets/style.css?v=20261201e">
-<script src="assets/site.js?v=20261201e" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=20261201h">
+<script src="assets/site.js?v=20261201h" defer></script>
 </head>
 <body>
 <div class="progress" aria-hidden="true"></div>
@@ -17,15 +17,15 @@
   <div class="w">
     <div class="ai-who">게임 프로그래머 문인수</div>
     <div class="kicker"><span class="bar"></span><b>AI 활용</b></div>
-    <h1 class="ai-title">AI로 만들고, <em>판정은 직접.</em></h1>
-    <p class="ai-lead">생성하고 검수하고 확인하는 과정을 한 화면에 모은 <b>작업 도구 STUDIO</b>(C# WPF)를 직접 만들어 쓰고 있습니다.</p>
-    <ol class="ai-flow"><li><span class="who me">직접</span><h4>기준을 정합니다</h4><p>기준 그림, 팔레트, 통과 조건을 먼저 정합니다.</p></li><li><span class="who">AI</span><h4>만듭니다</h4><p>Claude Code로 도구와 코드를 짜고, Codex로 캐릭터와 옷 그림을 뽑습니다.</p></li><li><span class="who">자동</span><h4>검수합니다</h4><p>몸과 옷의 어긋남, 선 굵기 같은 항목을 스크립트가 재서 통과 · 실패를 남깁니다.</p></li><li><span class="who me">직접</span><h4>판정합니다</h4><p>스튜디오 화면에서 재생해 보고, 어긋난 프레임은 손으로 고칩니다.</p></li></ol>
+    <h1 class="ai-title">AI 에셋 생성 파이프라인,<br><em>C# 하네스로 구축.</em></h1>
+    <p class="ai-lead">AI 생성 → 자동 검수 → 재시도 → 확인을 하나로 묶은 <b>하네스 STUDIO</b>(C# WPF)를 직접 만들어 쓰고 있습니다.</p>
+    <ol class="ai-flow"><li><span class="who me">직접</span><h4>기준을 정합니다</h4><p>기준 그림, 팔레트, 통과 조건을 먼저 정합니다.</p></li><li><span class="who">AI</span><h4>생성합니다</h4><p>하네스가 기준 그림과 지시문을 Codex에 넘겨 캐릭터와 옷 그림을 뽑습니다.</p></li><li><span class="who">자동</span><h4>검수합니다</h4><p>몸과 옷의 어긋남, 비율, 선 굵기를 스크립트가 재서 통과 · 실패를 남깁니다.</p></li><li><span class="who me">직접</span><h4>확인합니다</h4><p>같은 화면에서 재생해 보고, 다시 뽑거나 어긋난 프레임을 손으로 고칩니다.</p></li></ol>
     <article class="ai-shot reveal">
-      <div class="ai-cap"><span class="label">파츠 조합</span><h3>옷은 한 번만 뽑고, <em>조합은 겹치기만</em></h3><p>기본 몸 동작을 한 번 만들고, 옷 조각을 동작마다 따로 생성해 겹칩니다. 조합을 바꿀 때는 새로 생성하지 않아 바로 바뀌고, 프레임별 검사 결과가 화면 아래에 남습니다.</p></div>
-      <a href="assets/img/studio/parts.webp"><img src="assets/img/studio/parts.webp" alt="직접 만든 스튜디오의 파츠 조합 화면"></a>
+      <div class="ai-cap"><span class="label">파츠 조합</span><h3>생성부터 검수까지, <em>한 흐름으로</em></h3><p>기본 몸 동작과 옷 조각을 AI로 생성하고, 정렬 · 후처리 · 검사를 이어서 돌립니다. 만들어 둔 조각은 겹치기만 하면 되므로 조합을 바꿔도 새로 생성하지 않습니다.</p></div>
+      <a href="assets/img/studio/parts-tool.webp"><img src="assets/img/studio/parts-tool.webp" alt="직접 만든 스튜디오의 파츠 조합 화면"></a>
     </article><article class="ai-shot reveal">
-      <div class="ai-cap"><span class="label">UI 키트</span><h3>UI 조각 114개를 <em>코드로 한 번에</em></h3><p>창, 버튼, 게이지, 아이콘을 파이썬 코드가 그립니다. 팔레트를 한 곳에서 바꾸고 다시 생성하면 전체가 함께 바뀌고, 9-slice 경계와 설명은 JSON으로 남습니다.</p></div>
-      <a href="assets/img/studio/kit.webp"><img src="assets/img/studio/kit.webp" alt="직접 만든 스튜디오의 UI 키트 화면"></a>
+      <div class="ai-cap"><span class="label">UI 키트</span><h3>UI 에셋도 <em>같은 하네스에서</em></h3><p>생성 스크립트를 하네스에서 바로 실행하고 결과를 확인합니다. 창, 버튼, 게이지, 아이콘이 한 팔레트를 쓰고, 게임이 읽을 9-slice 정보는 JSON으로 남습니다.</p></div>
+      <a href="assets/img/studio/kit-tool.webp"><img src="assets/img/studio/kit-tool.webp" alt="직접 만든 스튜디오의 UI 키트 화면"></a>
     </article>
     <a class="more" href="projects/unity-ai/">AI로 만든 게임 보기 →</a>
   </div>
@@ -82,9 +82,9 @@
 <article class="proj reveal">
     <div class="txt">
       <span class="ghost-no" aria-hidden="true">01</span>
-      <div class="meta-line">AI로 만든 Unity 게임 2종 · 2026.11.07 – 2026.12.01 · 3인 · 1인</div>
+      <div class="meta-line">AI로 만든 Unity 게임 2종 · 2026.11.07 – 2026.11.30 · 3인 · 1인</div>
       <h3>AI 활용 게임 개발</h3>
-      <p>AI와 함께 만든 Unity 게임 두 편입니다. 1주짜리 게임잼에서 3명이 만든 잠입 액션과, 혼자 5일 동안 만든 방치형 RPG입니다. 무엇을 만들지 정하고 완료를 판정하는 일은 직접, 시안 · 구현 · 반복 확인은 AI와 나눠 했습니다.</p>
+      <p>AI와 함께 만든 Unity 게임 두 편입니다. 1주짜리 게임잼에서 3명이 만든 잠입 액션과, 혼자 3일 동안 만든 방치형 RPG입니다. 무엇을 만들지 정하고 완료를 판정하는 일은 직접, 시안 · 구현 · 반복 확인은 AI와 나눠 했습니다.</p>
       <ul><li>판단은 직접, 반복은 AI와 나눠서</li><li>아티팩트 시안 → 씬 세팅, 자동 플레이로 QA</li><li>시안부터 3D 모델 · 이펙트까지 생성 파이프라인</li></ul>
       <a class="more" href="projects/unity-ai/">자세히 보기 →</a>
     </div>
