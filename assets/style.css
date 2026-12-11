@@ -368,3 +368,18 @@ footer { background: var(--bg); }
 /* 좁은 화면: 긴 코드 블록이 페이지를 넓히지 않게 */
 .case-body > *, .stack > * { min-width: 0; }
 @media (max-width: 960px) { .case-body { grid-template-columns: minmax(0, 1fr); } .stack { grid-template-columns: minmax(0, 1fr); } }
+
+/* 06 그 외 프로젝트: 왼쪽 글, 오른쪽 2×2 사진 */
+.proj.etc { grid-template-columns: 0.8fr 1.6fr; align-items: start; }
+.proj.etc:nth-of-type(even) { grid-template-columns: 0.8fr 1.6fr; }
+.etc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 28px; }
+.etc-item .pic { display: block; overflow: hidden; border: 1px solid var(--line); }
+.etc-item .pic img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; transition: transform .4s; }
+.etc-item:hover .pic img { transform: scale(1.04); }
+.etc-item h4 { font-size: 21px; font-weight: 800; letter-spacing: -.02em; margin: 14px 0 6px; }
+.etc-item .meta-line { font-size: 12.5px; }
+.proj.etc .etc-item ul { margin: 10px 0 10px; }
+.proj.etc .etc-item li { font-size: 14.5px; padding: 6px 0; }
+.etc-item .gh { font-size: 13.5px; color: var(--acc); }
+@media (max-width: 960px) { .proj.etc, .proj.etc:nth-of-type(even) { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .etc-grid { grid-template-columns: 1fr; } }
